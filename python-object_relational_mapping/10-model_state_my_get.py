@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""lists all State objects that contain the letter a from the database."""
+""" prints the State object with the name passed as argument from the database."""
 
 
 from sqlalchemy import create_engine
