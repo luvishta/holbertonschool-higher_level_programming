@@ -25,7 +25,6 @@ if __name__ == "__main__":
     states = states.filter(State.name.contains('a'))
     states = states.order_by(State.id)
 
-    
     for state in session.query(State).filter(State.name.like('%a%')).all():
         session.delete(state)
     session.commit()
