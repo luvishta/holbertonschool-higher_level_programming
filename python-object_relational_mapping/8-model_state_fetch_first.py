@@ -5,7 +5,6 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from sys import argv
-
 from model_state import Base, State
 
 if __name__ == "__main__":
@@ -22,11 +21,11 @@ if __name__ == "__main__":
     Session = sessionmaker(bind=engine)
     session = Session()
     
-    states = session.query(State).order_by(State.id).first()
+    state = session.query(State).order_by(State.id).first()
 
-    if State is None:
+    if state is None:
         print("Nothing")
     else:
-        print("{}: {}".format(State.id, State.name))
+        print("{}: {}".format(state.id, state.name))
 
     session.close()
