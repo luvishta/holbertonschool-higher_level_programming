@@ -22,8 +22,7 @@ if __name__ == "__main__":
     session = Session()
 
     states = session.get(State, 2)
-
-if states:
-    states.name = "New Mexico"
-    session.commit()
-session.close()
+    if states:
+        states.name = "New Mexico"
+        session.commit()
+        session.close()
