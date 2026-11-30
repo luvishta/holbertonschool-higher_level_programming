@@ -21,9 +21,9 @@ if __name__ == "__main__":
     Session = sessionmaker(bind=engine)
     session = Session()
 
-    state = session.get(State, 2)
+    states = session.get(State, 2)
 
-if state:
-    state.name = "New Mexico"
+if states:
+    states.name = "New Mexico"
     session.commit()
     session.close()
