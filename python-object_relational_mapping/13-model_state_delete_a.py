@@ -23,6 +23,8 @@ if __name__ == "__main__":
 
     states = session.query(State)
     states = states.filter(State.name.contains('a'))
+     states = states.order_by(State.id)
+
     
     for state in states:
         session.delete(state)
