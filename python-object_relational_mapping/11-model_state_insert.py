@@ -24,6 +24,6 @@ if __name__ == "__main__":
     states = State(name="Louisiana")
     session.add(states)
     session.commit()
-    
+
     print(states.id)
     session.close()
