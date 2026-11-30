@@ -26,4 +26,4 @@ if __name__ == "__main__":
 if states:
     states.name = "New Mexico"
     session.commit()
-    session.close()
+session.close()
